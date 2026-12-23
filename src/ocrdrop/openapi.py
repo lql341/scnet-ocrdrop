@@ -1,6 +1,6 @@
 """SCNet OpenAPI transport primitives.
 
-Authentication and endpoint behavior follow the MIT-licensed scnet-hpc
+Authentication and endpoint behavior follow the scnet-hpc
 implementation. This module is dependency-free and intentionally keeps tokens
 in memory only.
 """

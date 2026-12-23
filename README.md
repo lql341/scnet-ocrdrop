@@ -823,6 +823,6 @@ python3 scripts/public_release_audit.py --history
 
 ## License
 
-Apache-2.0。OCR backend 及模型遵循各自许可证，本仓库不重新分发它们。
+MITNC-1.0。OCR backend 及模型遵循各自许可证，本仓库不重新分发它们。
 SCNet OpenAPI 和凭据存储代码的来源说明见
 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)。
