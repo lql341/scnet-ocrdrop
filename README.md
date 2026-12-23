@@ -138,7 +138,7 @@ Cluster login node
 scnet-ocrdrop/
 ├── .github/
 │   └── workflows/
-│       └── tests.yml                    # Python 3.8/3.10/3.12 CI
+│       └── tests.yml                    # Python 3.10/3.12 CI
 ├── bin/
 │   ├── scnet-ocrdrop                    # 通用入口
 │   ├── kunshan-mineru3                  # 昆山 MinerU 3 快捷入口
